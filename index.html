@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Fuel Pass</title>
+    <link href="style.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="top-header">
+        <div class="header-container">
+            <div class="logo-container">
+                <!-- Using the generated logo image -->
+                <img src="logo.png" alt="Sri Lanka National Emblem" class="emblem" />
+            </div>
+            
+            <div class="language-toggle">
+                <button class="lang-btn active">English</button>
+                <button class="lang-btn">සිංහල</button>
+                <button class="lang-btn">தமிழ்</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="login-card">
+            <h1 class="login-title">LOGIN</h1>
+            <p class="register-text">
+                Don't have an account? <a href="registration.html" class="register-link">Register Here</a>
+            </p>
+
+            <form class="login-form" id="loginForm">
+                <div class="input-group">
+                    <label for="mobile">Mobile Number<span class="required">*</span></label>
+                    <input type="tel" id="mobile" placeholder="Ex: 0777123456" />
+                </div>
+                
+                <button type="submit" class="otp-btn" id="sendOtpBtn" disabled>Send OTP</button>
+            </form>
+        </div>
+
+        <div class="footer-links">
+            <a href="#" class="blue-link">FAQs (Frequently asked questions)</a>
+            <a href="#" class="grey-link">Terms & Conditions</a>
+            <a href="#" class="grey-link">Privacy Notice</a>
+        </div>
+    </main>
+
+    <footer class="bottom-footer">
+        <img src="footer.png" alt="Sponsor Logos" class="sponsor-img" />
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

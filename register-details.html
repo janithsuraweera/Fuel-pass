@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Fuel Pass - Register Details</title>
+    <link href="style.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="top-header">
+        <div class="header-container">
+            <a href="index.html" class="logo-link">
+                <img src="logo.png" alt="Sri Lanka National Emblem" class="emblem" />
+            </a>
+            <div class="language-toggle">
+                <button class="lang-btn active">English</button>
+                <button class="lang-btn" id="sinhalaToggle">සිංහල</button>
+                <button class="lang-btn">தமிழ்</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="reg-card">
+            <h1 class="login-title" id="regTitle">REGISTRATION</h1>
+            <p class="register-text" id="hasAccountText">
+                Already have an account? <a href="index.html" class="register-link">Login Here</a>
+            </p>
+
+            <div class="footer-links center-links">
+                <a href="#" class="blue-link">FAQs (Frequently asked questions)</a>
+                <a href="#" class="grey-link">Terms & Conditions</a>
+                <a href="#" class="grey-link">Privacy Notice</a>
+            </div>
+
+            <div class="tab-header">
+                <div class="tab-item active" id="personalTab">Personal Details</div>
+                <div class="tab-item" id="vehicleTab">Vehicle Details</div>
+            </div>
+
+            <form class="reg-form" id="regForm">
+                <div class="form-row">
+                    <div class="input-group flex-2">
+                        <label>NIC Number<span class="required">*</span></label>
+                        <div class="input-with-select">
+                            <input type="text" placeholder="Ex: 895675466V" />
+                            <select class="type-select">
+                                <option>NIC</option>
+                                <option>Passport</option>
+                                <option>BRN</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-row split">
+                    <div class="input-group">
+                        <label>Mobile Number<span class="required">*</span></label>
+                        <input type="tel" id="mobile" placeholder="Ex: 0777123456" />
+                        <button type="button" class="form-inline-btn grey-btn" id="sendOtpBtn">Send OTP</button>
+                    </div>
+                    <div class="input-group">
+                        <label>OTP<span class="required">*</span></label>
+                        <input type="text" id="otp" placeholder="Ex: 123456" />
+                        <button type="button" class="form-inline-btn grey-btn" id="verifyBtn">Verify</button>
+                    </div>
+                </div>
+
+                <div class="form-row split">
+                    <div class="input-group">
+                        <label>First Name<span class="required">*</span></label>
+                        <input type="text" id="firstName" placeholder="Ex: Saman" />
+                    </div>
+                    <div class="input-group">
+                        <label>Last Name:</label>
+                        <input type="text" id="lastName" placeholder="Ex: Perera" />
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Address<span class="required">*</span></label>
+                        <input type="text" id="address" placeholder="Ex: 399/8, Station Road, Colombo" />
+                    </div>
+                </div>
+                
+                <button type="button" class="next-btn" id="nextBtn" disabled>Next</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="bottom-footer">
+        <img src="footer.png" alt="Sponsor Logos" class="sponsor-img" />
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
